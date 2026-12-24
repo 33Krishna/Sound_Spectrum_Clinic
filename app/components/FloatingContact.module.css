@@ -1,0 +1,42 @@
+.buttons {
+  position: fixed;
+  right: 24px;
+  bottom: calc(20px + env(safe-area-inset-bottom));
+  display: grid;
+  gap: 11px;
+  z-index: 8;
+}
+.buttons a {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  color: white;
+  background: var(--primary);
+  border-radius: 50%;
+  box-shadow: 0 5px 18px #15273b2b;
+  border: 2px solid white;
+  font-size: 18px;
+}
+.buttons a:last-child {
+  background: #19c65b;
+  font-size: 25px;
+}
+.buttons a:hover {
+  transform: translateY(-3px) scale(1.05);
+}
+@media (max-width: 760px) {
+  .buttons {
+    right: 10px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    gap: 7px;
+  }
+  .buttons a {
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+  .buttons a:last-child {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,109 @@
+#contact form {
+  border: 1px solid #eeeaf4;
+  gap: 13px;
+  box-shadow: 0 12px 40px #3820470c;
+}
+#contact form h3 {
+  font-size: 23px;
+  padding: 0 0 10px;
+}
+#contact form .field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  min-width: 0;
+}
+#contact form .field svg {
+  position: absolute;
+  left: 15px;
+  color: var(--accent);
+  pointer-events: none;
+  width: 17px;
+  height: 17px;
+}
+#contact form .field .caret {
+  right: 15px;
+  left: auto;
+  transition: 0.25s;
+}
+#contact form .field :is(input, select) {
+  width: 100%;
+  border-radius: 11px;
+  border: 1px solid #e6e2ec;
+  background: #fcfbfe;
+  padding: 14px 14px 14px 44px;
+  line-height: 1.4;
+  outline: none;
+  color: var(--ink);
+  transition: 0.2s;
+}
+#contact form .field :is(input, select):focus {
+  box-shadow: 0 0 0 3px #782fa712;
+  border-color: #ab80c8;
+  background: white;
+}
+#contact form .field select {
+  appearance: none;
+  cursor: pointer;
+  padding-right: 34px;
+}
+#contact form .field input::placeholder,
+#contact form .field select:invalid {
+  color: #657286;
+  opacity: 1;
+}
+#contact form .field select:open + .caret {
+  rotate: 180deg;
+}
+#contact option {
+  color: var(--ink);
+  background: white;
+}
+#contact form .cta {
+  margin-top: 6px;
+  padding: 12px 28px;
+}
+@supports (appearance: base-select) {
+  #contact form .field select,
+  #contact select::picker(select) {
+    appearance: base-select;
+  }
+  #contact select::picker-icon {
+    display: none;
+  }
+  #contact select::picker(select) {
+    border: 1px solid #e4dcea;
+    padding: 6px;
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 12px 34px #3f22561a;
+    margin-block: 5px;
+  }
+  #contact option {
+    padding: 11px 15px;
+    border-radius: 9px;
+    cursor: pointer;
+  }
+  #contact option:disabled {
+    display: none;
+  }
+  #contact option:is(:checked, :hover, :focus) {
+    background: var(--wash);
+    color: var(--accent);
+  }
+}
+@media (max-width: 420px) {
+  #contact form .field select {
+    font-size: 13px;
+    padding-left: 36px;
+    padding-right: 26px;
+  }
+  #contact form .field svg {
+    left: 10px;
+  }
+  #contact form .field .caret {
+    left: auto;
+    right: 8px;
+  }
+}

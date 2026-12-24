@@ -1,0 +1,67 @@
+.branch h3 {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+}
+.branch h3 small {
+  margin-top: 3px;
+  font-size: 12px;
+  font-weight: 400;
+}
+.branch address {
+  justify-content: flex-start;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+  gap: 11px;
+}
+.branch address strong {
+  display: block;
+  color: var(--ink);
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+.branch address div span {
+  display: block;
+}
+.branchNumber {
+  background: var(--wash);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  width: 23px;
+  height: 23px;
+  flex: none;
+  border-radius: 50%;
+  align-self: flex-start;
+  font-weight: bold;
+}
+.branch address svg {
+  margin-left: auto;
+}
+.branch .actions {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.branch .actions :is(button, a) {
+  font-size: 13px;
+  padding: 9px 15px;
+  gap: 8px;
+}
+@media (max-width: 540px) {
+  .branch address {
+    padding: 14px;
+    gap: 8px;
+  }
+  .branch .actions {
+    gap: 6px;
+  }
+  .branch .actions :is(button, a) {
+    padding: 10px 8px;
+    font-size: 12px;
+    flex: auto;
+  }
+  .branch .actions .cta {
+    width: 100%;
+  }
+}

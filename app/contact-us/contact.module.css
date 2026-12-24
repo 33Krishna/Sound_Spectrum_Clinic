@@ -1,0 +1,65 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px;
+  padding-block: 70px;
+  align-items: start;
+}
+.layout h2 {
+  font-size: 22px;
+  letter-spacing: -0.3px;
+  line-height: 1.25;
+}
+.layout h3 {
+  font-size: 13px;
+  margin: 20px 0 5px;
+}
+.layout a {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+.layout a:hover {
+  text-decoration: underline;
+}
+.layout svg {
+  flex: none;
+  margin-top: 3px;
+  color: var(--primary);
+}
+.layout .address {
+  color: var(--muted);
+}
+.layout form {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+.layout form input,
+.layout form button {
+  width: 100%;
+  min-width: 0;
+  border-radius: 9px;
+  padding: 10px 14px;
+  font-size: 13px;
+}
+.layout form input:focus {
+  outline: 2px solid #ac7dce;
+}
+@media (max-width: 760px) {
+  .layout {
+    grid-template-columns: 100%;
+    gap: 26px;
+    padding-block: 60px;
+  }
+  .layout h2 {
+    font-size: 20px;
+  }
+  .layout form button {
+    width: 100%;
+  }
+}

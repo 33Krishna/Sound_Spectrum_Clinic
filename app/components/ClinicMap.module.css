@@ -1,0 +1,38 @@
+.panel {
+  margin-top: 20px;
+  background: white;
+  border: 1px solid #e6e5ef;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+.panel iframe {
+  display: block;
+  width: 100%;
+  height: clamp(255px, 27vw, 370px);
+  border: 0;
+  background: var(--wash);
+}
+.panel > div,
+.panel a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.panel > div {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  font-size: 14px;
+}
+.panel a {
+  color: var(--primary);
+  font-weight: 700;
+}
+@media (max-width: 540px) {
+  .panel > div {
+    font-size: 13px;
+    padding: 12px;
+  }
+}

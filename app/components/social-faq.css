@@ -1,0 +1,161 @@
+.chat,
+.chat:hover {
+  background: #25d366;
+  color: white;
+  box-shadow: 0 4px 12px #25d36630;
+}
+.chat svg {
+  width: 71%;
+  height: 71%;
+}
+.cta.whatsapp svg {
+  color: #25d366;
+  background: white;
+  border-radius: 50%;
+  padding: 2px;
+  width: 25px;
+  height: 25px;
+}
+.cta.whatsapp {
+  padding: 8px 18px;
+  gap: 9px;
+}
+dialog form small,
+#contact form small {
+  padding: 0;
+  line-height: 1.5;
+}
+footer .actions {
+  gap: 14px;
+}
+footer .actions a {
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  padding: 0;
+}
+footer .actions a:hover {
+  transform: translateY(-3px);
+}
+.facebook,
+.facebook:hover {
+  color: #0866ff;
+}
+.instagram,
+.instagram:hover {
+  color: white;
+  background: radial-gradient(
+    circle at 28% 100%,
+    #ffd600,
+    #ff4439 35%,
+    #e50078 59%,
+    #6334df 95%
+  );
+  border-radius: 28%;
+  width: 27px;
+  height: 27px;
+}
+.instagram svg {
+  width: 85%;
+  height: 85%;
+}
+.googleLink {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--primary);
+  font-weight: 700;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+#faq {
+  max-width: 1180px;
+  display: grid;
+  grid-template-columns: 35% 1fr;
+  gap: 7%;
+}
+#faq h2 {
+  margin-bottom: 25px;
+}
+.ask {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+}
+#faq article {
+  border: 1px solid #eee9f4;
+  border-radius: 16px;
+  margin-bottom: 12px;
+  transition: 0.3s;
+  background: white;
+}
+#faq article.expanded {
+  border-color: #d6bee8;
+  box-shadow: var(--shadow);
+  background: #fcfaff;
+}
+#faq h3 {
+  margin: 0;
+  font-size: 16px;
+}
+#faq button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  padding: 19px 22px;
+}
+#faq button svg {
+  flex: none;
+  border-radius: 50%;
+  background: var(--wash);
+  color: var(--accent);
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+  transition: 0.3s;
+}
+#faq .expanded button svg {
+  rotate: 45deg;
+  color: white;
+  background: var(--primary);
+}
+.answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.32s ease,
+    opacity 0.25s;
+}
+.answer > div {
+  overflow: hidden;
+}
+.expanded .answer {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+.answer p {
+  margin: 0;
+  padding: 0 22px 22px;
+  font-size: 15px;
+}
+@media (max-width: 760px) {
+  #faq {
+    grid-template-columns: 100%;
+    gap: 26px;
+  }
+  #faq h3 {
+    font-size: 14px;
+  }
+  #faq button {
+    padding: 14px;
+  }
+  .answer p {
+    font-size: 14px;
+    padding: 0 14px 16px;
+  }
+}

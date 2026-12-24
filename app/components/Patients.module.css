@@ -1,0 +1,147 @@
+section.section[id] {
+  padding-block: 68px 54px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 15% 45%, #fff3f5, transparent 56%),
+    radial-gradient(ellipse at 85% 55%, #fff3f5, transparent 60%), #fffdfd;
+}
+.section h2 {
+  font-size: clamp(26px, 3vw, 42px);
+}
+.section h2 + p {
+  margin: 12px 0 44px;
+}
+.google {
+  font-size: 1em;
+  letter-spacing: -0.05em;
+  font-weight: 700;
+}
+.rating,
+.head,
+.stars,
+.pager,
+.pager button {
+  display: flex;
+  align-items: center;
+}
+.rating,
+.pager,
+.pager button {
+  justify-content: center;
+}
+.rating {
+  gap: 12px;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0 auto 40px;
+  width: fit-content;
+}
+.rating .google {
+  font-size: 20px;
+}
+.stars {
+  gap: 3px;
+  color: #ffc600;
+}
+.stars svg {
+  width: 1em;
+  height: 1em;
+}
+.rating .stars {
+  font-size: 14px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 21px;
+  text-align: left;
+}
+.grid article {
+  padding: 21px;
+  background: white;
+  box-shadow: 0 8px 26px #34212d0d;
+  border-radius: 11px;
+  min-height: 220px;
+}
+.head {
+  gap: 11px;
+  font-size: 13px;
+  line-height: 1.25;
+}
+.head small {
+  font-size: 11px;
+}
+.head .stars {
+  font-size: 10px;
+  margin: 2px 0;
+  gap: 2px;
+}
+.head .google {
+  margin-left: auto;
+  opacity: 0.72;
+}
+.initial {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  background: #ffedef;
+  color: #ee495e;
+  font-weight: 700;
+}
+.grid p {
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 14px 0 0;
+}
+.pager {
+  margin-top: 35px;
+}
+.pager button:not(.dot) {
+  border-radius: 50%;
+  border: 1px solid #e1e5ec;
+  background: white;
+  width: 35px;
+  height: 35px;
+  margin-inline: 9px;
+  font-size: 12px;
+}
+.dot {
+  width: 18px;
+  height: 35px;
+}
+.dot:after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  background: #fac3ca;
+  border-radius: 50%;
+  transition: 0.2s;
+}
+.dot[aria-current]:after,
+.dot:hover:after {
+  background: #ed495f;
+  scale: 1.28;
+}
+@media (max-width: 1050px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .grid article {
+    min-height: 0;
+  }
+  .rating {
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+  .section h2 + p {
+    margin-bottom: 25px;
+  }
+}
