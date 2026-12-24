@@ -8,8 +8,8 @@
     "start": "next start"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Rati Krishna",
+  "license": "UNLICENSED",
   "dependencies": {
     "@fontsource/dm-sans": "^5.3.1",
     "lucide-react": "^1.96.0",
