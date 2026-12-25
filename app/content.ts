@@ -105,8 +105,7 @@ export const brands = [
   "Coselgi",
   "Interton",
   "ReSound",
-  "Unitron",
-  "Vista",
+  "Oticon",
 ];
 export const services = [
   [

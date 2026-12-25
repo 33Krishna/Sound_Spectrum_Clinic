@@ -63,7 +63,7 @@ export function BrandListing() {
               </>
             }
           >
-            Compare hearing aids from eight brands with free trials,
+            Compare hearing aids from {makers.length} brands with free trials,
             professional fitting and follow-up support at Sound Spectrum in
             Bhubaneswar and Nimapada.
           </PageBanner>

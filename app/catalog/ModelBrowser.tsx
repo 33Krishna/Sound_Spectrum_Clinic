@@ -17,7 +17,7 @@ function ProductCard({
   code: string;
   open: Open;
 }) {
-  const style = styles.find((a) => a.type === code)!;
+  const style = styles.find((a) => a.type === code);
   const title = nameOf(m);
   return (
     <article className={s.product}>
@@ -30,9 +30,19 @@ function ProductCard({
         <a href={"/brands/" + m.brand.toLowerCase()}>{m.brand}</a>
         <h3>{m.name}</h3>
         <ul>
-          <li>{style.name}</li>
-          <li>{style.features[0]}</li>
-          <li>Fitting and follow-up</li>
+          {style ? (
+            <>
+              <li>{style.name}</li>
+              <li>{style.features[0]}</li>
+              <li>Fitting and follow-up</li>
+            </>
+          ) : (
+            <>
+              <li>Check compatibility with your hearing aid</li>
+              <li>Ask about individual accessories</li>
+              <li>Get help with setup</li>
+            </>
+          )}
         </ul>
         <button
           className="cta"
@@ -191,9 +201,7 @@ export function ModelBrowser({
                 {filterGroup(
                   "Type",
                   type,
-                  styles
-                    .map((a) => a.type)
-                    .filter((t) => items.some((m) => m.types.includes(t))),
+                  Array.from(new Set(items.flatMap((m) => m.types))),
                   setType,
                 )}
                 <button onClick={clear}>Clear filters</button>

@@ -12,10 +12,8 @@ const copy: Record<string, string> = {
     "Browse the Move Pro and Presto Pro families, including behind-the-ear and in-the-canal designs.",
   ReSound:
     "Explore Vivia, OMNIA, ONE and Key hearing aids, including discreet in-ear and rechargeable designs.",
-  Unitron:
-    "Compare the compact Insera B-10 with the Moxi S-R receiver-in-canal design.",
-  Vista:
-    "See Vista S and Vista V side by side and ask about fitting, controls and care for each model.",
+  Oticon:
+    "Explore Oticon receiver-in-canal hearing aids and ask which accessories work with your device.",
 };
 export const makers = brands.map((name) => {
   const slug = name.toLowerCase(),
